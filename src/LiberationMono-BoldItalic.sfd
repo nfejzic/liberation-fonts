@@ -4646,11 +4646,11 @@ EndTTInstrs
 LayerCount: 2
 Fore
 SplineSet
-299 409 m 1,0,-1
- 346 653 l 1,1,-1
- 926 653 l 1,2,-1
- 879 409 l 1,3,-1
- 299 409 l 1,0,-1
+330 569 m 1,0,-1
+373 793 l 1,1,-1
+953 793 l 1,2,-1
+910 569 l 1,3,-1
+330 569 l 1,0,-1
 EndSplineSet
 Validated: 1
 EndChar
